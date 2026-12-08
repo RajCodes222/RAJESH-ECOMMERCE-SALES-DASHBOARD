@@ -240,7 +240,7 @@ This project strengthened my analytical thinking and helped me understand how da
 
 ## Dashboard Preview
 
-![E-Commerce Sales Dashboard](Screenshots/ecommerce-sales-dashboard.png)
+![E-Commerce Sales Dashboard](sales_dashboards.png)
 
 ---
 
